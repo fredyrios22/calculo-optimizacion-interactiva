@@ -15,3 +15,6 @@ En GitHub: Settings → Pages → Build and deployment → Deploy from a branch 
 
 ## Declaración de IA
 Consultar `DECLARACION_IA.md`: incluye herramienta, empresa, modelo identificado, plan ChatGPT Plus, contribuciones, decisiones del autor y estado de verificación.
+
+## Actualización v1.4 — 2 de diciembre de 2026
+El autor confirmó la revisión de v1.3 y solicitó visualizar simultáneamente lámina, caja y gráfica. Se reorganizó el laboratorio en tres paneles sincronizados en escritorio, con controles comunes, vista ampliada y adaptación a pantallas estrechas. Se preservan los cálculos y las actividades. La comprobación de la distribución en navegadores y resoluciones reales sigue pendiente.
