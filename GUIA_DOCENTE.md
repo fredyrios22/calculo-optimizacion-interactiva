@@ -64,3 +64,6 @@ El simulador inicia en x=3, sincroniza el desarrollo plano, la proyección isom�
 | Cierre | Sistematizar y transferir | Modelo de lámina rectangular |
 
 El docente solicita predicciones antes de revelar soluciones y orienta la comparación de representaciones. Los tiempos originales se conservan; su suficiencia deberá comprobarse en una implementación real. La prueba en navegador de la versión v1.1 sigue pendiente.
+
+## Actualización v1.2 — 2 de diciembre de 2026
+En la etapa 2 se añade un control de plegado de 0° a 90°, con reproducción y detención, y una tangente dinámica opcional con pendiente V′(x)=12(x−5)(x−15) en cm². El volumen mostrado corresponde a la caja final, no a una configuración parcialmente plegada. Pedir al estudiante comparar el signo de V′ antes y después de x=5 y explicar la tangente horizontal. Se conservan los 90 minutos. El autor confirmó las ocho comprobaciones funcionales de v1.1; v1.2 requiere una nueva prueba en navegador.
