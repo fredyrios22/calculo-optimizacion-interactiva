@@ -70,3 +70,6 @@ En la etapa 2 se añade un control de plegado de 0° a 90°, con reproducción y
 
 ## Actualización v1.3 — 2 de diciembre de 2026
 El autor confirmó la validación funcional de v1.2. Se incorporó MathML nativo en tres ecuaciones principales para mantener independencia de bibliotecas externas, pistas progresivas, una pregunta de dominio con retroalimentación diferenciada, guardado local de respuestas escritas y ajustes de diseño adaptable. Las respuestas no se transmiten al docente; pueden borrarse desde la página. Pedir al estudiante intentar cada actividad antes de abrir pistas o soluciones. Se mantienen los tiempos de clase; falta comprobar su suficiencia en una aplicación real y validar v1.3 en navegador, móvil y tecnologías de asistencia.
+
+## Actualización v1.4 — 2 de diciembre de 2026
+El autor confirmó la revisión de v1.3 y solicitó visualizar simultáneamente lámina, caja y gráfica. Se reorganizó el laboratorio en tres paneles sincronizados en escritorio, con controles comunes, vista ampliada y adaptación a pantallas estrechas. Se preservan los cálculos y las actividades. La comprobación de la distribución en navegadores y resoluciones reales sigue pendiente.
