@@ -45,3 +45,6 @@ GPT-6.2 apoyó la implementación del plegado geométrico animado y de la tangen
 
 ## Tercera intervención del 2 de diciembre de 2026 — v1.3
 El autor confirmó la validación funcional de v1.2 y aprobó las mejoras de v1.3. GPT-6.2 apoyó la implementación de MathML nativo, pistas, retroalimentación, almacenamiento local y ajustes de diseño. Se guardaron los cambios en GitHub; no se ha comprobado aún la ejecución de v1.3 en navegador ni su accesibilidad integral.
+
+## Actualización v1.4 — 2 de diciembre de 2026
+El autor confirmó la revisión de v1.3 y solicitó visualizar simultáneamente lámina, caja y gráfica. Se reorganizó el laboratorio en tres paneles sincronizados en escritorio, con controles comunes, vista ampliada y adaptación a pantallas estrechas. Se preservan los cálculos y las actividades. La comprobación de la distribución en navegadores y resoluciones reales sigue pendiente.
