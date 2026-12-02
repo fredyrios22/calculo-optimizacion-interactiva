@@ -39,3 +39,6 @@ El apoyo de IA no sustituye la comprensión ni la justificación de los resultad
 
 ## Actualización del 2 de diciembre de 2026
 Se utilizó ChatGPT (OpenAI, GPT-6.2, plan Plus previamente confirmado por el autor) para incorporar el diagnóstico, fundamentos conceptuales, contraejemplos gráficos y proyección isométrica dinámica. El autor aprobó estas mejoras. La actualización se guardó en GitHub; todavía no se acredita una prueba integral de la versión actualizada en navegador. Esta identificación del modelo corresponde a la intervención de esta fecha, no a todas las anteriores.
+
+## Segunda intervención del 2 de diciembre de 2026 — v1.2
+GPT-6.2 apoyó la implementación del plegado geométrico animado y de la tangente dinámica. El autor confirmó las ocho comprobaciones funcionales de v1.1 y autorizó las nuevas mejoras. Los archivos v1.2 se guardaron en GitHub; la prueba en navegador de esta versión está pendiente.
