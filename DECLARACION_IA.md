@@ -36,3 +36,6 @@ La portada suministrada contiene otros autores, por lo que no se presume corresp
 
 ## Integridad académica
 El apoyo de IA no sustituye la comprensión ni la justificación de los resultados matemáticos. El autor deberá poder explicar de manera independiente las decisiones pedagógicas y las demostraciones presentadas.
+
+## Actualización del 2 de diciembre de 2026
+Se utilizó ChatGPT (OpenAI, GPT-6.2, plan Plus previamente confirmado por el autor) para incorporar el diagnóstico, fundamentos conceptuales, contraejemplos gráficos y proyección isométrica dinámica. El autor aprobó estas mejoras. La actualización se guardó en GitHub; todavía no se acredita una prueba integral de la versión actualizada en navegador. Esta identificación del modelo corresponde a la intervención de esta fecha, no a todas las anteriores.
