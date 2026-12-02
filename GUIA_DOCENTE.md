@@ -67,3 +67,6 @@ El docente solicita predicciones antes de revelar soluciones y orienta la compar
 
 ## Actualización v1.2 — 2 de diciembre de 2026
 En la etapa 2 se añade un control de plegado de 0° a 90°, con reproducción y detención, y una tangente dinámica opcional con pendiente V′(x)=12(x−5)(x−15) en cm². El volumen mostrado corresponde a la caja final, no a una configuración parcialmente plegada. Pedir al estudiante comparar el signo de V′ antes y después de x=5 y explicar la tangente horizontal. Se conservan los 90 minutos. El autor confirmó las ocho comprobaciones funcionales de v1.1; v1.2 requiere una nueva prueba en navegador.
+
+## Actualización v1.3 — 2 de diciembre de 2026
+El autor confirmó la validación funcional de v1.2. Se incorporó MathML nativo en tres ecuaciones principales para mantener independencia de bibliotecas externas, pistas progresivas, una pregunta de dominio con retroalimentación diferenciada, guardado local de respuestas escritas y ajustes de diseño adaptable. Las respuestas no se transmiten al docente; pueden borrarse desde la página. Pedir al estudiante intentar cada actividad antes de abrir pistas o soluciones. Se mantienen los tiempos de clase; falta comprobar su suficiencia en una aplicación real y validar v1.3 en navegador, móvil y tecnologías de asistencia.
