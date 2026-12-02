@@ -31,13 +31,13 @@ Para una lámina de 30×30 cm: V(x)=x(30−2x)², 0<x<15. V'(x)=12(x−5)(x−15
 - Inferir máximo absoluto únicamente de V''(5)<0: distinguir criterio local de argumento global por monotonía.
 
 ## Verificación del simulador
-El control restringe x a [0.5,14.5] con pasos de 0.1 cm para evitar cajas degeneradas. La función matemática admite todo 0<x<15; el deslizador muestra un subconjunto. Las dimensiones y el volumen se calculan directamente con x, 30−2x y x(30−2x)². La gráfica SVG representa esa función sobre [0,15] solo como referencia visual, incluyendo los valores límite de volumen 0 en extremos que **no pertenecen** al dominio físico.
+El control restringe x a [0.1,14.9] con pasos de 0.1 cm para evitar cajas degeneradas. La función matemática admite todo 0<x<15; el deslizador muestra un subconjunto. Las dimensiones y el volumen se calculan directamente con x, 30−2x y x(30−2x)². La gráfica SVG representa esa función sobre [0,15] solo como referencia visual, incluyendo los valores límite de volumen 0 en extremos que **no pertenecen** al dominio físico.
 
 ## Trabajo independiente
 Lámina rectangular de 30×20 cm: V=x(30−2x)(20−2x), 0<x<10. Derivada V'=12x²−200x+600. Solución óptima x=(25−5√7)/3 cm, con prueba por signos. Respuesta en la web.
 
 ## Entrega y pendientes
-Abrir index.html en un navegador moderno, sin instalación. Publicar en alojamiento web estático y comprobar el enlace público, los permisos, los botones, los cálculos y la visualización en móvil. Personalizar identificación del estudiante. Incorporar bibliografía **realmente consultada** y declaración de IA con herramienta, empresa, modelo/versión, plan, fechas, aportes y procedimiento de verificación. No se deben inventar referencias ni fechas.
+Abrir index.html en un navegador moderno, sin instalación. Comprobar la versión actualizada en el alojamiento web estático ya publicado, los permisos, los botones, los cálculos y la visualización en móvil. Personalizar identificación del estudiante. Incorporar bibliografía **realmente consultada** y declaración de IA con herramienta, empresa, modelo/versión, plan, fechas, aportes y procedimiento de verificación. No se deben inventar referencias ni fechas.
 
 ## Transparencia de IA
 Se utilizó ChatGPT (OpenAI, GPT-6) como apoyo para redactar el prototipo, la guía y las explicaciones en noviembre de 2026. El autor revisó el prototipo visualmente y tomó decisiones sobre el recorrido didáctico. Antes de entregar, consultar DECLARACION_IA.md (plan ChatGPT Plus confirmado) y documentar la verificación integral efectivamente realizada. Incorporar solo bibliografía consultada.
@@ -49,3 +49,18 @@ Robert Smith. *Cálculo, trascendentes tempranas*. McGraw-Hill, 2019.
 Referencia consignada en el recurso del aula virtual de Matemáticas de la Universidad de Antioquia: https://matematicas.udea.edu.co/virtual/mod/url/view.php?id=21371
 
 La portada facilitada por el autor presenta también a Roland B. Minton y Ziad A. T. Rafhi; no se ha verificado que esa portada corresponda a la misma ficha del recurso institucional.
+
+## Actualización v1.1 — 2 de diciembre de 2026
+El simulador inicia en x=3, sincroniza el desarrollo plano, la proyección isométrica de la caja abierta, las dimensiones y la gráfica con extremos abiertos. Se añadió diagnóstico inicial y fundamentación de extremos, Fermat, valor extremo y criterios de derivadas.
+
+| Etapa | Intención didáctica | Evidencia esperada |
+|---|---|---|
+| Inicio | Activar conocimientos previos | Predicción y respuestas diagnósticas |
+| Simulador | Coordinar representaciones y conjeturar | Registro de dimensiones y volúmenes |
+| Modelo | Traducir restricciones geométricas | Función objetivo y dominio justificado |
+| Derivadas | Diferenciar conjetura y demostración | Argumento de monotonía y máximo absoluto |
+| Práctica | Transferir y refutar generalizaciones | Soluciones y contraejemplo |
+| Evaluación | Valorar comprensión conceptual | Argumentos sobre dominio y prueba global |
+| Cierre | Sistematizar y transferir | Modelo de lámina rectangular |
+
+El docente solicita predicciones antes de revelar soluciones y orienta la comparación de representaciones. Los tiempos originales se conservan; su suficiencia deberá comprobarse en una implementación real. La prueba en navegador de la versión v1.1 sigue pendiente.
