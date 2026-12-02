@@ -42,3 +42,6 @@ Se utilizó ChatGPT (OpenAI, GPT-6.2, plan Plus previamente confirmado por el au
 
 ## Segunda intervención del 2 de diciembre de 2026 — v1.2
 GPT-6.2 apoyó la implementación del plegado geométrico animado y de la tangente dinámica. El autor confirmó las ocho comprobaciones funcionales de v1.1 y autorizó las nuevas mejoras. Los archivos v1.2 se guardaron en GitHub; la prueba en navegador de esta versión está pendiente.
+
+## Tercera intervención del 2 de diciembre de 2026 — v1.3
+El autor confirmó la validación funcional de v1.2 y aprobó las mejoras de v1.3. GPT-6.2 apoyó la implementación de MathML nativo, pistas, retroalimentación, almacenamiento local y ajustes de diseño. Se guardaron los cambios en GitHub; no se ha comprobado aún la ejecución de v1.3 en navegador ni su accesibilidad integral.
