@@ -11,7 +11,7 @@
 ## Publicación
 En GitHub: Settings → Pages → Build and deployment → Deploy from a branch → rama main, carpeta /(root). Guardar y verificar la URL publicada desde un navegador privado.
 
-**Estado:** v1.1 en revisión. Publicación inicial confirmada por el autor; falta comprobar el despliegue actualizado, la interacción y la bibliografía.
+**Estado:** v1.2 en revisión. v1.1 validada funcionalmente por el autor; v1.2 añade plegado animado y tangente dinámica. Publicación inicial confirmada por el autor; falta comprobar el despliegue actualizado, la interacción y la bibliografía.
 
 ## Declaración de IA
 Consultar `DECLARACION_IA.md`: incluye herramienta, empresa, modelo identificado, plan ChatGPT Plus, contribuciones, decisiones del autor y estado de verificación.
