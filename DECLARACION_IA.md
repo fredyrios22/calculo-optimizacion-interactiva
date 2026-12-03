@@ -28,10 +28,11 @@ El autor definió el objetivo de construir una clase digital de 90 minutos, sele
 ## Verificación pendiente
 No se debe afirmar que se ejecutó una prueba exhaustiva de navegadores, dispositivos o accesibilidad, ni que todos los controles se probaron desde la URL pública. Antes de entregar, verificar el simulador, navegación, soluciones y visualización móvil.
 
-## Fuentes y bibliografía
-Referencia indicada por el autor desde el aula virtual de Matemáticas de la Universidad de Antioquia: Robert Smith. *Cálculo, trascendentes tempranas*. McGraw-Hill, 2019. https://matematicas.udea.edu.co/virtual/mod/url/view.php?id=21371
+## Bibliografía de referencia del curso
 
-La portada suministrada contiene otros autores, por lo que no se presume correspondencia exacta con la ficha institucional. Los ejercicios de esta clase se desarrollaron para la actividad y no se atribuyen a páginas específicas del libro.
+Smith, R. T., Minton, R. B., & Rafhi, Z. A. T. (2019). *Cálculo: trascendentes tempranas* (J. E. Murrieta Murrieta & A. E. García Hernández, Trads.; 5.ª ed.). McGraw-Hill/Interamericana Editores. (Trabajo original publicado en 2018).
+
+ISBN 978-1-4562-6987-6. Acceso: https://www.ebooks7-24.com/?il=9166. Datos verificados mediante portada y créditos editoriales aportados por el autor. No se atribuyen ejercicios a páginas específicas no verificadas.
 
 
 ## Integridad académica
