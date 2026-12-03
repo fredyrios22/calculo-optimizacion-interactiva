@@ -8,7 +8,7 @@
 ## Herramienta utilizada
 - **Herramienta:** ChatGPT.
 - **Empresa:** OpenAI.
-- **Modelo identificado en esta revisión:** GPT-6.
+- **Modelos documentados:** GPT-6 (noviembre de 2026) y GPT-6.2 (2 de diciembre de 2026).
 - **Plan confirmado por el autor:** ChatGPT Plus.
 - **Fecha de esta actualización documental:** 17 de noviembre de 2026 (hora de Colombia).
 - **Fechas exactas de otras intervenciones de IA:** no documentadas aquí; no se atribuyen fechas no verificadas.
@@ -25,8 +25,8 @@ El autor definió el objetivo de construir una clase digital de 90 minutos, sele
 - Se comprobó que los archivos principales quedaron almacenados en el repositorio GitHub.
 - El autor confirmó que podía abrir el enlace público de la clase.
 
-## Verificación pendiente
-No se debe afirmar que se ejecutó una prueba exhaustiva de navegadores, dispositivos o accesibilidad, ni que todos los controles se probaron desde la URL pública. Antes de entregar, verificar el simulador, navegación, soluciones y visualización móvil.
+## Alcance de la verificación
+El autor confirmó las siete comprobaciones de v2.0: versión pública, bibliografía, acceso privado, laboratorio, visualización en teléfono, cinco archivos en ZIP y apertura local sin conexión. No se realizó una auditoría exhaustiva de accesibilidad ni de todos los navegadores.
 
 ## Bibliografía de referencia del curso
 
@@ -50,5 +50,6 @@ El autor confirmó la validación funcional de v1.2 y aprobó las mejoras de v1.
 ## Actualización v1.4 — 2 de diciembre de 2026
 El autor confirmó la revisión de v1.3 y solicitó visualizar simultáneamente lámina, caja y gráfica. Se reorganizó el laboratorio en tres paneles sincronizados en escritorio, con controles comunes, vista ampliada y adaptación a pantallas estrechas. Se preservan los cálculos y las actividades. La comprobación de la distribución en navegadores y resoluciones reales sigue pendiente.
 
-## Cierre documental v2.0 — 2 de diciembre de 2026 (Colombia)
-El autor confirmó la revisión de v1.3 (10 comprobaciones) y v1.4 (6 comprobaciones), incluida la vista ampliada. No se acredita una prueba exhaustiva en móvil, tecnologías de asistencia o ventana privada. Se verificaron los datos bibliográficos mediante las capturas aportadas por el autor. Se revisó el valor numérico del máximo de la lámina rectangular: x≈3.924 cm, V≈1056.31 cm³. Las notas de versiones anteriores son registros históricos, no el estado actual. Pendiente: comprobar despliegue v2.0 y preparar ZIP de entrega.
+## Estado final — v2.0.1 (2 de diciembre de 2026, Colombia)
+El autor confirmó las siete comprobaciones de v2.0: versión pública, bibliografía, acceso privado, laboratorio, visualización en teléfono, cinco archivos en ZIP y apertura local sin conexión. No se realizó una auditoría exhaustiva de accesibilidad ni de todos los navegadores.
+La revisión editorial v2.0.1 reorganiza las pistas y completa la prueba del ejercicio independiente, sin cambiar el código del simulador. Los apartados de versiones anteriores son históricos. Descargar nuevamente el ZIP y comprobar la edición publicada antes de subir a Moodle.
