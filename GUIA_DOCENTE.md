@@ -37,10 +37,10 @@ El control restringe x a [0.1,14.9] con pasos de 0.1 cm para evitar cajas degene
 Lámina rectangular de 30×20 cm: V=x(30−2x)(20−2x), 0<x<10. Derivada V'=12x²−200x+600. Solución óptima x=(25−5√7)/3 cm, con prueba por signos. Respuesta en la web.
 
 ## Entrega y pendientes
-Abrir index.html en un navegador moderno, sin instalación. Comprobar la versión actualizada en el alojamiento web estático ya publicado, los permisos, los botones, los cálculos y la visualización en móvil. Personalizar identificación del estudiante. Incorporar bibliografía **realmente consultada** y declaración de IA con herramienta, empresa, modelo/versión, plan, fechas, aportes y procedimiento de verificación. No se deben inventar referencias ni fechas.
+Abrir index.html en un navegador moderno, sin instalación. Comprobar la versión actualizada en el alojamiento web estático ya publicado, los permisos, los botones, los cálculos y la visualización en móvil. Personalizar identificación del estudiante. Consultar la bibliografía de referencia verificada y la declaración de IA adjunta. No se deben inventar referencias ni fechas.
 
 ## Transparencia de IA
-Se utilizó ChatGPT (OpenAI, GPT-6) como apoyo para redactar el prototipo, la guía y las explicaciones en noviembre de 2026. El autor revisó el prototipo visualmente y tomó decisiones sobre el recorrido didáctico. Antes de entregar, consultar DECLARACION_IA.md (plan ChatGPT Plus confirmado) y documentar la verificación integral efectivamente realizada. Incorporar solo bibliografía consultada.
+Se utilizó ChatGPT (OpenAI, GPT-6) como apoyo para redactar el prototipo, la guía y las explicaciones en noviembre de 2026. El autor revisó el prototipo visualmente y tomó decisiones sobre el recorrido didáctico. Antes de entregar, consultar DECLARACION_IA.md (plan ChatGPT Plus confirmado) y documentar la verificación integral efectivamente realizada. La referencia del curso se verificó mediante portada y créditos editoriales.
 
 
 ## Bibliografía de referencia del curso
@@ -73,3 +73,6 @@ El autor confirmó la validación funcional de v1.2. Se incorporó MathML nativo
 
 ## Actualización v1.4 — 2 de diciembre de 2026
 El autor confirmó la revisión de v1.3 y solicitó visualizar simultáneamente lámina, caja y gráfica. Se reorganizó el laboratorio en tres paneles sincronizados en escritorio, con controles comunes, vista ampliada y adaptación a pantallas estrechas. Se preservan los cálculos y las actividades. La comprobación de la distribución en navegadores y resoluciones reales sigue pendiente.
+
+## Cierre documental v2.0 — 2 de diciembre de 2026 (Colombia)
+El autor confirmó la revisión de v1.3 (10 comprobaciones) y v1.4 (6 comprobaciones), incluida la vista ampliada. No se acredita una prueba exhaustiva en móvil, tecnologías de asistencia o ventana privada. Se verificaron los datos bibliográficos mediante las capturas aportadas por el autor. Se revisó el valor numérico del máximo de la lámina rectangular: x≈3.924 cm, V≈1056.31 cm³. Las notas de versiones anteriores son registros históricos, no el estado actual. Pendiente: comprobar despliegue v2.0 y preparar ZIP de entrega.
