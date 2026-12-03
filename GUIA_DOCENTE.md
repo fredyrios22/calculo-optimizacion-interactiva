@@ -44,11 +44,11 @@ Se utilizó ChatGPT (OpenAI, GPT-6) como apoyo para redactar el prototipo, la gu
 
 
 ## Bibliografía de referencia del curso
-Robert Smith. *Cálculo, trascendentes tempranas*. McGraw-Hill, 2019.
 
-Referencia consignada en el recurso del aula virtual de Matemáticas de la Universidad de Antioquia: https://matematicas.udea.edu.co/virtual/mod/url/view.php?id=21371
+Smith, R. T., Minton, R. B., & Rafhi, Z. A. T. (2019). *Cálculo: trascendentes tempranas* (J. E. Murrieta Murrieta & A. E. García Hernández, Trads.; 5.ª ed.). McGraw-Hill/Interamericana Editores. (Trabajo original publicado en 2018).
 
-La portada facilitada por el autor presenta también a Roland B. Minton y Ziad A. T. Rafhi; no se ha verificado que esa portada corresponda a la misma ficha del recurso institucional.
+ISBN 978-1-4562-6987-6. Acceso: https://www.ebooks7-24.com/?il=9166. Datos verificados mediante portada y créditos editoriales aportados por el autor. No se atribuyen ejercicios a páginas específicas no verificadas.
+
 
 ## Actualización v1.1 — 2 de diciembre de 2026
 El simulador inicia en x=3, sincroniza el desarrollo plano, la proyección isométrica de la caja abierta, las dimensiones y la gráfica con extremos abiertos. Se añadió diagnóstico inicial y fundamentación de extremos, Fermat, valor extremo y criterios de derivadas.
