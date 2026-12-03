@@ -34,10 +34,10 @@ Para una lámina de 30×30 cm: V(x)=x(30−2x)², 0<x<15. V'(x)=12(x−5)(x−15
 El control restringe x a [0.1,14.9] con pasos de 0.1 cm para evitar cajas degeneradas. La función matemática admite todo 0<x<15; el deslizador muestra un subconjunto. Las dimensiones y el volumen se calculan directamente con x, 30−2x y x(30−2x)². La gráfica SVG representa esa función sobre [0,15] solo como referencia visual, incluyendo los valores límite de volumen 0 en extremos que **no pertenecen** al dominio físico.
 
 ## Trabajo independiente
-Lámina rectangular de 30×20 cm: V=x(30−2x)(20−2x), 0<x<10. Derivada V'=12x²−200x+600. Solución óptima x=(25−5√7)/3 cm, con prueba por signos. Respuesta en la web.
+Lámina rectangular de 30×20 cm: V=x(30−2x)(20−2x), 0<x<10. Derivada V'=12x²−200x+600. Solución óptima α=(25−5√7)/3 cm. La otra raíz β=(25+5√7)/3 es mayor que 10. V′=12(x−α)(x−β) es positiva en (0,α) y negativa en (α,10), lo que prueba el máximo absoluto. El ejemplo de la caja introduce la modelación; el cercado transfiere el método a una restricción lineal; la actividad 1 practica la transferencia y la actividad 2 refuta una generalización incorrecta.
 
-## Entrega y pendientes
-Abrir index.html en un navegador moderno, sin instalación. Comprobar la versión actualizada en el alojamiento web estático ya publicado, los permisos, los botones, los cálculos y la visualización en móvil. Personalizar identificación del estudiante. Consultar la bibliografía de referencia verificada y la declaración de IA adjunta. No se deben inventar referencias ni fechas.
+## Entrega
+Abrir index.html en un navegador moderno, sin instalación. Comprobar la versión actualizada en el alojamiento web estático ya publicado, los permisos, los botones, los cálculos y la visualización en móvil. Consultar la bibliografía de referencia verificada y la declaración de IA adjunta. No se deben inventar referencias ni fechas.
 
 ## Transparencia de IA
 Se utilizó ChatGPT (OpenAI, GPT-6) como apoyo para redactar el prototipo, la guía y las explicaciones en noviembre de 2026. El autor revisó el prototipo visualmente y tomó decisiones sobre el recorrido didáctico. Antes de entregar, consultar DECLARACION_IA.md (plan ChatGPT Plus confirmado) y documentar la verificación integral efectivamente realizada. La referencia del curso se verificó mediante portada y créditos editoriales.
@@ -74,5 +74,6 @@ El autor confirmó la validación funcional de v1.2. Se incorporó MathML nativo
 ## Actualización v1.4 — 2 de diciembre de 2026
 El autor confirmó la revisión de v1.3 y solicitó visualizar simultáneamente lámina, caja y gráfica. Se reorganizó el laboratorio en tres paneles sincronizados en escritorio, con controles comunes, vista ampliada y adaptación a pantallas estrechas. Se preservan los cálculos y las actividades. La comprobación de la distribución en navegadores y resoluciones reales sigue pendiente.
 
-## Cierre documental v2.0 — 2 de diciembre de 2026 (Colombia)
-El autor confirmó la revisión de v1.3 (10 comprobaciones) y v1.4 (6 comprobaciones), incluida la vista ampliada. No se acredita una prueba exhaustiva en móvil, tecnologías de asistencia o ventana privada. Se verificaron los datos bibliográficos mediante las capturas aportadas por el autor. Se revisó el valor numérico del máximo de la lámina rectangular: x≈3.924 cm, V≈1056.31 cm³. Las notas de versiones anteriores son registros históricos, no el estado actual. Pendiente: comprobar despliegue v2.0 y preparar ZIP de entrega.
+## Estado final — v2.0.1 (2 de diciembre de 2026, Colombia)
+El autor confirmó las siete comprobaciones de v2.0: versión pública, bibliografía, acceso privado, laboratorio, visualización en teléfono, cinco archivos en ZIP y apertura local sin conexión. No se realizó una auditoría exhaustiva de accesibilidad ni de todos los navegadores.
+La revisión editorial v2.0.1 reorganiza las pistas y completa la prueba del ejercicio independiente, sin cambiar el código del simulador. Los apartados de versiones anteriores son históricos. Descargar nuevamente el ZIP y comprobar la edición publicada antes de subir a Moodle.
