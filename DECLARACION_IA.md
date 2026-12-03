@@ -49,3 +49,6 @@ El autor confirmó la validación funcional de v1.2 y aprobó las mejoras de v1.
 
 ## Actualización v1.4 — 2 de diciembre de 2026
 El autor confirmó la revisión de v1.3 y solicitó visualizar simultáneamente lámina, caja y gráfica. Se reorganizó el laboratorio en tres paneles sincronizados en escritorio, con controles comunes, vista ampliada y adaptación a pantallas estrechas. Se preservan los cálculos y las actividades. La comprobación de la distribución en navegadores y resoluciones reales sigue pendiente.
+
+## Cierre documental v2.0 — 2 de diciembre de 2026 (Colombia)
+El autor confirmó la revisión de v1.3 (10 comprobaciones) y v1.4 (6 comprobaciones), incluida la vista ampliada. No se acredita una prueba exhaustiva en móvil, tecnologías de asistencia o ventana privada. Se verificaron los datos bibliográficos mediante las capturas aportadas por el autor. Se revisó el valor numérico del máximo de la lámina rectangular: x≈3.924 cm, V≈1056.31 cm³. Las notas de versiones anteriores son registros históricos, no el estado actual. Pendiente: comprobar despliegue v2.0 y preparar ZIP de entrega.
